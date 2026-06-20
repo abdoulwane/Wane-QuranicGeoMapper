@@ -1,0 +1,6 @@
+{
+  "name": "Quran Coordinate Mapper",
+  "description": "An interactive mapping platform that translates global longitude and latitude coordinates into unique Surah and Verse mappings, complete with multiple translation language overlays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
